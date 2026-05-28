@@ -1,0 +1,14 @@
+goos: linux
+goarch: amd64
+pkg: windowslog-fenxi/internal/parser
+cpu: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+BenchmarkParseLine-3   	 1377907	       860.5 ns/op	 135.97 MB/s	     336 B/op	       8 allocs/op
+PASS
+ok  	windowslog-fenxi/internal/parser	1.920s
+goos: linux
+goarch: amd64
+pkg: windowslog-fenxi/internal/pipeline
+cpu: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+BenchmarkProcess-3   	      76	  16354431 ns/op	1565.32 MB/s	    4456 B/op	       9 allocs/op
+PASS
+ok  	windowslog-fenxi/internal/pipeline	1.587s
